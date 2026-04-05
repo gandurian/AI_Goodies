@@ -12,7 +12,7 @@ A growing collection of resources for Claude Cowork, Claude Code, and beyond. Bu
 
 ### `claude-skills/` — Custom Skills for Claude
 
-Drop-in skill folders that extend Claude's capabilities. Copy into `.claude/skills/` and go.
+Custom skills that extend Claude's capabilities for academic work.
 
 | Skill | Description |
 |-------|-------------|
@@ -29,14 +29,18 @@ Handpicked resources — AI tools for academics, MCP servers, useful datasets, T
 
 ---
 
-## Quick Start
+## Installing Skills
 
-### Installing a Claude Skill
+### Claude Desktop (Cowork Mode)
 
-1. Clone this repo (or download the folder you need)
-2. Copy the skill folder into your project's `.claude/skills/` directory
-3. Open Claude Desktop → Cowork mode, or use Claude Code in terminal
-4. Claude automatically detects the skill — just start prompting
+1. Download the `.skill` file from this repo
+2. Open Claude Desktop → Cowork → Skills → Manage Skills
+3. Click **Add Skill** and select the downloaded `.skill` file
+4. Done — Claude automatically detects the skill and you can start prompting
+
+### Claude Code (CLI)
+
+For Claude Code, copy the skill folder into your project's `.claude/skills/` directory:
 
 ```
 your-project/
@@ -45,18 +49,12 @@ your-project/
 │       └── trdizin-academic-search/
 │           ├── SKILL.md
 │           └── references/
-│               └── api_reference.md
 └── ...
 ```
 
 ### How Skills Work
 
 Skills are structured instruction files that teach Claude how to use specific tools or APIs. No code runs on your machine — Claude reads the skill and makes API calls from its sandbox. Think of it as a detailed prompt with domain knowledge baked in.
-
-Each skill folder contains:
-
-- `SKILL.md` — workflows, parameters, and examples
-- `references/` — detailed API docs, response formats
 
 ### Requirements
 
@@ -112,7 +110,7 @@ Claude Cowork, Claude Code ve ötesi için büyüyen bir kaynak koleksiyonu. Bir
 
 #### `claude-skills/` — Claude İçin Özel Skill'ler
 
-Claude'un yeteneklerini genişleten hazır klasörler. `.claude/skills/` dizinine kopyalayın, kullanmaya başlayın.
+Akademik iş akışları için Claude'un yeteneklerini genişleten özel skill'ler.
 
 | Skill | Açıklama |
 |-------|----------|
@@ -133,10 +131,16 @@ Seçilmiş kaynaklar — akademisyenler için AI araçları, MCP sunucuları, fa
 
 #### Skill Kurulumu
 
-1. Bu repo'yu klonlayın (veya ihtiyacınız olan klasörü indirin)
-2. Skill klasörünü projenizin `.claude/skills/` dizinine kopyalayın
-3. Claude Desktop → Cowork mode açın veya terminalde Claude Code kullanın
-4. Claude skill'i otomatik algılar — doğrudan kullanmaya başlayın
+**Claude Desktop (Cowork Mode):**
+
+1. Bu repo'dan `.skill` dosyasını indirin
+2. Claude Desktop → Cowork → Skills → Manage Skills
+3. **Add Skill**'e tıklayın ve indirdiğiniz `.skill` dosyasını seçin
+4. Hazır — Claude skill'i otomatik algılar, doğrudan kullanmaya başlayın
+
+**Claude Code (Terminal):**
+
+Skill klasörünü projenizin `.claude/skills/` dizinine kopyalayın:
 
 ```
 proje-klasörünüz/
@@ -145,7 +149,6 @@ proje-klasörünüz/
 │       └── trdizin-academic-search/
 │           ├── SKILL.md
 │           └── references/
-│               └── api_reference.md
 └── ...
 ```
 
