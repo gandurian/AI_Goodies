@@ -19,9 +19,13 @@ Custom skills that extend Claude's capabilities for academic work.
 | [**trdizin-academic-search**](claude-skills/trdizin-academic-search/) | Search Turkey's national academic database (TR Dizin) — publications, authors, journals, institutions. Real data, not hallucinations. |
 | *more coming soon* | Exam generation, literature review, study guides... |
 
-### `prompts/` — Curated Prompts *(coming soon)*
+### `prompts/` — Curated Prompts
 
 Reusable prompt templates for academic workflows — literature review, paper writing, peer review, course design.
+
+| Prompt | Description |
+|--------|-------------|
+| [**deep-research-literature-mapping**](prompts/deep-research-literature-mapping.md) | Structured literature mapping prompt for Deep Research tools — theme extraction, key researchers, methodological breakdown, research gaps. Anti-hallucination guardrails built in. |
 
 ### `lists/` — Curated Lists *(coming soon)*
 
@@ -117,9 +121,13 @@ Akademik iş akışları için Claude'un yeteneklerini genişleten özel skill'l
 | [**trdizin-academic-search**](claude-skills/trdizin-academic-search/) | TRDizin'de makale, yazar, dergi ve kurum araması. Gerçek veri, uydurma referans değil. |
 | *yakında* | Sınav oluşturma, literatür taraması, çalışma kılavuzları... |
 
-#### `prompts/` — Hazır Prompt Şablonları *(yakında)*
+#### `prompts/` — Hazır Prompt Şablonları
 
 Akademik iş akışları için tekrar kullanılabilir promptlar — literatür tarama, makale yazım, hakemlik, ders tasarımı.
+
+| Prompt | Açıklama |
+|--------|----------|
+| [**deep-research-literature-mapping**](prompts/deep-research-literature-mapping.md) | Deep Research araçları için yapılandırılmış literatür haritalama prompt'u — tema çıkarma, anahtar araştırmacılar, metodolojik ayrım, araştırma boşlukları. Halüsinasyon önleyici kurallar dahil. |
 
 #### `lists/` — Derlenmiş Listeler *(yakında)*
 
@@ -197,3 +205,9 @@ MIT Lisansı — özgürce kullanın, atıf verilmesi takdir edilir.
 ---
 
 **Made by [Tarık Gandur](https://gandurian.com)** · [@drgandur](https://youtube.com/@drgandur)
+
+
+---
+Annotations: 0,6122 SHA-256 b4f2d41283e9c41b666f74e1c3dfecdaf6022d1e32b91d00ff8344cf7dc8efe1
+&Claude: 0,6122
+...
